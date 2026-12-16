@@ -31,10 +31,31 @@ Jar кладётся в папку `mods`. Другие моды не обяза
 
 Боря ведёт себя странно — нажмите **B**, опишите, что случилось, и пришлите `logs/latest.log` в канал.
 
+## Совместимые моды
+
+Все необязательны: Боря работает и без них. Ставьте версии **под 26.3**.
+
+| Мод | Что Боря с ним умеет |
+|---|---|
+| [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated) | сажает и собирает культуры, готовит в кастрюле и на доске, складывает блюда |
+| [Rustic Delight](https://modrinth.com/mod/rustic-delight) | культуры (перцы, хлопок, кофе) и блюда |
+| [More Delight](https://modrinth.com/mod/more-delight) | блюда — в еду на складе |
+| [Crate Delight](https://modrinth.com/mod/crate-delight) | ящики и мешки с едой — на склад |
+| [Storage Delight](https://modrinth.com/mod/storage-delight) | шкафы, ящики и комоды считает сундуками склада |
+| [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia) (+ [EpheroLib](https://www.curseforge.com/minecraft/mc-mods/epherolib)) | культуры, фруктовые деревья, дикие грядки, готовка |
+| [Let's Do Vinery](https://modrinth.com/mod/lets-do-vinery), [Bakery](https://modrinth.com/mod/lets-do-bakery), [Farm & Charm](https://modrinth.com/mod/lets-do-farm-charm) | вино, выпечка, станции готовки. Официальных сборок под 26.3 на 16.12 нет |
+| [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | рубит деревья и сажает саженцы мода |
+| [Alex's Caves Continued](https://modrinth.com/mod/alexs-caves-continued) | копает руды мода (урановую не трогает), знает его зверей и мобов |
+| [Alex's Mobs Continued](https://modrinth.com/mod/alexs-mobs-continued) | отличает хищников от мирных, реагирует на зверей |
+| [Naturalist](https://modrinth.com/mod/naturalist) | то же для зверей Naturalist |
+| [Waystones](https://modrinth.com/mod/waystones), [Ender Nexus](https://modrinth.com/mod/ender-nexus) | после твоего телепорта Боря догоняет тебя |
+| [FallingTree](https://modrinth.com/mod/fallingtree), [VeinMiner](https://modrinth.com/mod/veinminer) | не мешают: Боря рубит и копает как обычно |
+
+Совместимость сделана через общие теги, без жёстких зависимостей. Глубже с Alex's Caves (биомы, опасные блоки) — в планах.
+
 ## Что нового в 1.0.2
 
 - Экран «Как управлять Борей»: после первой встречи и кнопкой «Помощь» в настройках (J) — клавиши (R колесо, K навыки, J настройки, H окно Бори, B странность) и ссылки на канал, исходники и оригинал.
-- Отправка отметки (B) разработчику прямо из игры через приёмник `tools/reports` (Cloudflare Worker → Telegram). Ник, имя пользователя, папки и IP вырезаются. Кнопка «Отправить» появляется, когда в сборку вписан адрес приёмника.
 - «Реплики» в настройках (J), «Общее»: что говорит Боря — в чате и на экране, только в чате или только на экране. Своя настройка у каждого игрока.
 
 ## Что нового в 1.0
@@ -65,7 +86,3 @@ OUT=work/port26-jar tools/port/jar26.sh
 
 Окружение `work/port26` (jar игры, библиотеки Fabric, `cp.txt`) в репозиторий не входит, его нужно собрать под свою машину.
 Переменные: `WORK` — папка окружения (по умолчанию `./work`), `JH` — папка `bin` с Java 25.
-
-## Приёмник отчётов
-
-`tools/reports` — Cloudflare Worker, который пересылает отчёты из окна B в Telegram. Как поднять свой — `tools/reports/README.md`. Токен бота хранится только в секретах воркера.
