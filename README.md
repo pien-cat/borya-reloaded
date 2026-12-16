@@ -43,7 +43,7 @@ Jar кладётся в папку `mods`. Другие моды не обяза
 | [Crate Delight](https://modrinth.com/mod/crate-delight) | ящики и мешки с едой — на склад |
 | [Storage Delight](https://modrinth.com/mod/storage-delight) | шкафы, ящики и комоды считает сундуками склада |
 | [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia) (+ [EpheroLib](https://www.curseforge.com/minecraft/mc-mods/epherolib)) | культуры, фруктовые деревья, дикие грядки, готовка |
-| [Let's Do Vinery](https://modrinth.com/mod/lets-do-vinery), [Bakery](https://modrinth.com/mod/lets-do-bakery), [Farm & Charm](https://modrinth.com/mod/lets-do-farm-charm) | вино, выпечка, станции готовки. Официальных сборок под 26.3 на 16.12 нет |
+| [Let's Do Vinery](https://modrinth.com/mod/lets-do-vinery), [Bakery](https://modrinth.com/mod/lets-do-bakery-farmcharm-compat), [Farm & Charm](https://modrinth.com/mod/lets-do-farm-charm) (+ [Foundation](https://modrinth.com/mod/lets-do-foundation)) | вино, выпечка, станции готовки. Официально только 1.21.1 — под 26.3 через [патчер](#lets-do-под-263) |
 | [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | рубит деревья и сажает саженцы мода |
 | [Alex's Caves Continued](https://modrinth.com/mod/alexs-caves-continued) | копает руды мода (урановую не трогает), знает его зверей и мобов |
 | [Alex's Mobs Continued](https://modrinth.com/mod/alexs-mobs-continued) | отличает хищников от мирных, реагирует на зверей |
@@ -52,6 +52,17 @@ Jar кладётся в папку `mods`. Другие моды не обяза
 | [FallingTree](https://modrinth.com/mod/fallingtree), [VeinMiner](https://modrinth.com/mod/veinminer) | не мешают: Боря рубит и копает как обычно |
 
 Совместимость сделана через общие теги, без жёстких зависимостей. Глубже с Alex's Caves (биомы, опасные блоки) — в планах.
+
+### Let's Do под 26.3
+
+Официальных сборок Let's Do под 26.3 нет. Готовые jar мы не раздаём: текстуры и модели Let's Do — All Rights Reserved у автора (Satisfy). Вместо этого есть **патчер**, он собирает их у вас на компьютере:
+
+1. Скачайте `letsdo-26.3-patcher.jar` из [релизов](https://github.com/pien-cat/borya-reloaded/releases).
+2. Запустите двойным кликом (или `java -jar letsdo-26.3-patcher.jar`), выберите папку — можно сразу `mods`.
+3. Патчер сам скачает официальные Vinery 1.5.6, Bakery 2.1.12, Farm & Charm 1.1.31 и Foundation 1.1.0 (1.21.1) с Modrinth, проверит их SHA-1 и переделает под 26.3. Готовый результат он сверяет с эталоном, а если что-то не сходится — ничего не пишет.
+4. Положите рядом [Architectury](https://modrinth.com/mod/architectury-api/versions?g=26.3) и [Cloth Config](https://modrinth.com/mod/cloth-config/versions?g=26.3) под 26.3.
+
+Без интернета: `java -jar letsdo-26.3-patcher.jar --from <папка с официальными jar> --out <папка>`. Исходник патчера — [`tools/letsdo-patcher`](tools/letsdo-patcher), MIT. Это неофициальный порт: с багами Let's Do на 26.3 к нам, не к Satisfy.
 
 ## Что нового в 1.0.2
 
