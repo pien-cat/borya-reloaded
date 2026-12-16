@@ -19,17 +19,19 @@ Borya Reloaded бесплатный: без платных версий, под�
 
 Скачать jar: https://github.com/pien-cat/borya-reloaded/releases
 
-Нужно строго:
+Мод работает на Minecraft **26.3**. Что нужно:
 - Minecraft **26.3**;
 - Fabric Loader **0.19.3** или новее;
-- Fabric API **для 26.3** (проверено на 0.161.0+26.3): https://modrinth.com/mod/fabric-api/versions?g=26.3 — берите файл с `+26.3` в имени. Fabric API для 26.4 (`+26.4`) на 26.3 не запустится: «Incompatible mods found».
+- Fabric API **под 26.3** (проверено на 0.161.0+26.3): https://modrinth.com/mod/fabric-api/versions?g=26.3
 - Java 25.
+
+> Частая ошибка: Fabric API **не той версии**. Нужен файл, у которого в имени `+26.3`, например `fabric-api-0.161.0+26.3.jar`. Файл с `+26.4` — это Fabric API для Minecraft 26.4, а не для 26.3: с ним Fabric напишет «Incompatible mods found» и не запустит игру. Сам Боря тут ни при чём — замените Fabric API на версию `+26.3`.
 
 Jar кладётся в папку `mods`. Другие моды не обязательны.
 
 Игра не запускается — пришлите `logs/latest.log` или `crash-reports/crash-….txt` из папки игры.
 
-Боря ведёт себя странно — нажмите **B**, опишите, что случилось, и пришлите `logs/latest.log` в канал.
+Боря ведёт себя странно — нажмите **B**, опишите, что случилось (отметка запишется в лог), и пришлите `logs/latest.log` в канал.
 
 ## Совместимые моды
 
