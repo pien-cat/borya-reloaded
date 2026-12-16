@@ -6,4 +6,6 @@
 - «Реплики» в настройках (J): в чате и на экране / только в чате / только на экране.
 - Название клавиши настроек в «Управлении».
 
+**Let's Do под 26.3:** `letsdo-26.3-patcher.jar` — сам скачает официальные Vinery, Bakery, Farm & Charm и Foundation (1.21.1) с Modrinth и соберёт их под 26.3 у вас на компьютере. Запуск двойным кликом, подробности — в README, раздел «Let's Do под 26.3». Нужны ещё Architectury и Cloth Config под 26.3.
+
 Бесплатно, без монетизации. Оригинал — DoNila (https://t.me/mcfriend_borya). Канал форка: https://t.me/boryareloaded

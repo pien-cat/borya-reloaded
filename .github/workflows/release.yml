@@ -15,7 +15,8 @@ jobs:
           V=$(cat VERSION)
           J=Borya-Reloaded-$V-26.3.jar
           if gh release view "v$V" >/dev/null 2>&1; then
-            gh release upload "v$V" "$J" --clobber
+            gh release upload "v$V" *.jar --clobber
+            gh release edit "v$V" --notes-file NOTES.md
           else
-            gh release create "v$V" "$J" --verify-tag --latest --title "Borya Reloaded $V (Minecraft 26.3)" --notes-file NOTES.md
+            gh release create "v$V" *.jar --verify-tag --latest --title "Borya Reloaded $V (Minecraft 26.3)" --notes-file NOTES.md
           fi
