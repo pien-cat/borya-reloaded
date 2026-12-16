@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "mcfriend",
+  "version": "1.0.1",
+  "name": "Borya Reloaded",
+  "description": "Неофициальный фанатский форк мода «Боря» от DoNila (t.me/mcfriend_borya). Друг, который живёт рядом, учится у тебя и растёт вместе с тобой. Бета.",
+  "authors": [
+    "DoNila"
+  ],
+  "contributors": [
+    "silentaloud"
+  ],
+  "license": "LicenseRef-DoNila-NonCommercial",
+  "icon": "assets/mcfriend/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.donila.friend.McFriend"
+    ],
+    "client": [
+      "net.donila.friend.client.McFriendClient"
+    ]
+  },
+  "mixins": [
+    "mcfriend.mixins.json",
+    {
+      "config": "mcfriend.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

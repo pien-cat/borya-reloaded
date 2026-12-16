@@ -1,0 +1,12 @@
+# Сборка, игра, рантайм — гигабайты, в гит не тащим
+work/
+output/
+logs/
+*.log
+# Бинарники и декомпил чужого джарника
+*.jar
+*.zip
+*.tar.*
+inspection/tools/
+inspection/decompiled/
+__pycache__/

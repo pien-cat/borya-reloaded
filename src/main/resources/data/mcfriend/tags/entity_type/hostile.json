@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "alexsmobs:crocodile", "required": false },
+    { "id": "alexsmobs:anaconda", "required": false },
+    { "id": "alexsmobs:komodo_dragon", "required": false },
+    { "id": "alexsmobs:froststalker", "required": false },
+    { "id": "naturalist:alligator", "required": false }
+  ]
+}
