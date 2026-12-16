@@ -3,7 +3,7 @@
 Неофициальный фанатский форк мода «Боря» от DoNila для Minecraft 26.3 (Fabric).
 Оригинал и его автор: https://t.me/mcfriend_borya. Это не официальное продолжение.
 
-Канал форка: https://t.me/boryareloaded
+Канал форка (новости, вопросы, баги): [t.me/boryareloaded](https://t.me/boryareloaded)
 Исходники: https://github.com/pien-cat/borya-reloaded
 
 ## Разрешение автора
@@ -29,9 +29,9 @@ Borya Reloaded бесплатный: без платных версий, под�
 
 Jar кладётся в папку `mods`. Другие моды не обязательны.
 
-Игра не запускается — пришлите `logs/latest.log` или `crash-reports/crash-….txt` из папки игры.
+Игра не запускается — пришлите `logs/latest.log` или `crash-reports/crash-….txt` из папки игры в Telegram-канал форка: [t.me/boryareloaded](https://t.me/boryareloaded).
 
-Боря ведёт себя странно — нажмите **B**, опишите, что случилось (отметка запишется в лог), и пришлите `logs/latest.log` в канал.
+Боря ведёт себя странно — нажмите **B**, опишите, что случилось (отметка запишется в лог), и пришлите `logs/latest.log` в Telegram-канал форка: [t.me/boryareloaded](https://t.me/boryareloaded).
 
 ## Совместимые моды
 
@@ -65,7 +65,7 @@ Jar кладётся в папку `mods`. Другие моды не обяза
 2. Запустите двойным кликом (или `java -jar letsdo-26.3-patcher.jar`), выберите папку — можно сразу `mods`.
 3. Патчер сам скачает с Modrinth официальные Vinery 1.5.6, Bakery 2.1.12, Farm & Charm 1.1.31 и Foundation 1.1.0 (версии для 1.21.1) и переделает их под 26.3. В папке появятся 4 файла `letsdo-…+26.3.jar` и строка «Готово».
    - Патчер проверяет себя: скачанный файл должен быть ровно тем, что выложил автор, а готовый jar — байт в байт совпасть с нашей проверенной сборкой.
-   - Если что-то не совпало (файл на Modrinth подменили, скачался битым), патчер пишет «ОШИБКА: …» и **не создаёт** jar — сломанный мод в `mods` не попадёт. Запустите ещё раз; не помогло — пришлите текст ошибки в канал.
+   - Если что-то не совпало (файл на Modrinth подменили, скачался битым), патчер пишет «ОШИБКА: …» и **не создаёт** jar — сломанный мод в `mods` не попадёт. Запустите ещё раз; не помогло — пришлите текст ошибки в [t.me/boryareloaded](https://t.me/boryareloaded).
 4. Положите рядом [Architectury](https://modrinth.com/mod/architectury-api/versions?g=26.3) и [Cloth Config](https://modrinth.com/mod/cloth-config/versions?g=26.3) под 26.3.
 
 Без интернета: `java -jar letsdo-26.3-patcher.jar --from <папка с официальными jar> --out <папка>`. Исходник патчера — [`tools/letsdo-patcher`](tools/letsdo-patcher), MIT. Это неофициальный порт: с багами Let's Do на 26.3 к нам, не к Satisfy.
