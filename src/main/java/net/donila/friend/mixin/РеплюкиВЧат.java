@@ -40,6 +40,7 @@ public abstract class РеплюкиВЧат {
             java.util.UUID чей = net.donila.friend.entity.Хозяева.хозяин(боря);  // 10.12: в чат — только свой Боря, чужой говорит пузырём
             if (чей != null && !чей.equals(игра.player.getUUID())) continue;
             String кто = боря.hasCustomName() && боря.getCustomName() != null ? боря.getCustomName().getString() : "Боря";  // карточка 303: имя от хозяина
+            if (!net.donila.friend.client.ВыводРеплик.вЧат()) continue;  // настройки (J): «только на экране»
             игра.gui.hud.getChat().addClientSystemMessage(Component.literal("§7" + кто + ": " + текст + "§r"));
         }
     }

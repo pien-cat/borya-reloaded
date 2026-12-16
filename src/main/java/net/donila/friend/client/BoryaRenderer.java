@@ -72,7 +72,7 @@ public class BoryaRenderer extends WalkerRenderer {
    @Override
    public void submit(AvatarRenderState s, PoseStack поза, SubmitNodeCollector сдать, CameraRenderState камера) {
       super.submit(s, поза, сдать, камера);
-      if (BubbleHud.надГоловой() && s instanceof ХодокСостояние х && х.кто != null) {
+      if (BubbleHud.надГоловой() && ВыводРеплик.наЭкран() && s instanceof ХодокСостояние х && х.кто != null) {
          Bubbles.draw(х.кто, s, поза, сдать, камера);
       }
    }

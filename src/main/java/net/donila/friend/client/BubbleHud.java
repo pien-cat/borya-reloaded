@@ -46,6 +46,9 @@ public final class BubbleHud {
 
    public static void draw(GuiGraphicsExtractor холст) {
       Minecraft игра = Minecraft.getInstance();
+      if (!ВыводРеплик.наЭкран()) {
+         return;  // настройки (J): «только в чате»
+      }
       if (игра.player != null && игра.level != null && !игра.gui.hud.isHidden()) {
          Entity говорящий = найти(игра.player);
          if (говорящий != null) {
