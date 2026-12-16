@@ -58,10 +58,25 @@ public final class MarkScreen extends Screen {
       this.поле.setValue(this.набрано);
       this.addRenderableWidget(this.поле);
       this.setInitialFocus(this.поле);
-      this.addRenderableWidget(
-         Button.builder(Component.translatable("mcfriend.mark.save"), кнопка -> this.onClose()).bounds(this.width / 2 - 60, сверху + 80 + 8, 120, 20).build()
-      );
+      if (Отчёт.можно()) {
+         // две кнопки: отправить разработчику и просто сохранить в лог
+         Button отправить = Button.builder(Component.translatable("mcfriend.mark.send"), кнопка -> {
+            this.отправить = true;
+            this.onClose();
+         }).bounds(this.width / 2 - 124, сверху + 80 + 8, 120, 20).build();
+         отправить.setTooltip(net.minecraft.client.gui.components.Tooltip.create(Component.translatable("mcfriend.mark.send_hint")));
+         this.addRenderableWidget(отправить);
+         this.addRenderableWidget(
+            Button.builder(Component.translatable("mcfriend.mark.save"), кнопка -> this.onClose()).bounds(this.width / 2 + 4, сверху + 80 + 8, 120, 20).build()
+         );
+      } else {
+         this.addRenderableWidget(
+            Button.builder(Component.translatable("mcfriend.mark.save"), кнопка -> this.onClose()).bounds(this.width / 2 - 60, сверху + 80 + 8, 120, 20).build()
+         );
+      }
    }
+
+   private boolean отправить;
 
    @Override
    public boolean keyPressed(KeyEvent событие) {
@@ -81,6 +96,11 @@ public final class MarkScreen extends Screen {
       Отметка.текст(this.номер, this.поле.getValue());
       if (this.minecraft != null && this.minecraft.player != null) {
          this.minecraft.player.sendSystemMessage(Component.translatable("mcfriend.mark.saved", this.номер));
+      }
+
+      if (this.отправить) {
+         this.отправить = false;
+         Отчёт.отправить(this.номер, this.поле.getValue());
       }
 
       super.onClose();

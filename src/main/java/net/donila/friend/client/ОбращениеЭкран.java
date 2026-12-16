@@ -91,6 +91,13 @@ public class ОбращениеЭкран extends Screen {
         this.onClose();
     }
 
+    /** При первой встрече следом — экран помощи с клавишами и ссылками. */
+    @Override
+    public void onClose() {
+        if (this.первый) ПомощьЭкран.открыть(null);
+        else super.onClose();
+    }
+
     @Override
     public void extractRenderState(GuiGraphicsExtractor холст, int мышьX, int мышьY, float доля) {
         super.extractRenderState(холст, мышьX, мышьY, доля);

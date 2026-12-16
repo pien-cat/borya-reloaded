@@ -168,6 +168,8 @@ public class НастройкиЭкран extends Screen {
         if (вкладка == 0) this.общее(ц, верх); else if (вкладка == 1) this.работа(ц, верх); else if (вкладка == 2) this.дом(ц, верх); else if (вкладка == 3) this.сундуки(ц, верх); else this.звери(ц, верх);
         this.addRenderableWidget(подсказка(Button.builder(Component.literal("Готово"), b -> this.onClose())
                 .bounds(ц - 50, this.height - 26, 100, 20).build(), "Закрыть окно. Всё уже сохранено — каждая кнопка срабатывает сразу."));
+        this.addRenderableWidget(подсказка(Button.builder(Component.literal("Помощь"), b -> { this.запомнитьИмя(); ПомощьЭкран.открыть(this); })
+                .bounds(ц + 56, this.height - 26, 64, 20).build(), "Клавиши мода, канал Borya Reloaded и исходники."));
         this.обновитьПодписи();
     }
 

@@ -1,0 +1,17 @@
+# Приёмник отчётов Borya Reloaded (Cloudflare Workers, бесплатный план).
+name = "borya-reports"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# лимит 3 отчёта в минуту с одного IP
+[[ratelimits]]
+name = "LIMIT_MINUTE"
+namespace_id = "1001"
+  [ratelimits.simple]
+  limit = 3
+  period = 60
+
+# лимит 20 в сутки: KV создаётся командой из README, сюда вписывается его id
+# [[kv_namespaces]]
+# binding = "LIMIT_DAY"
+# id = "<id из wrangler kv namespace create>"
