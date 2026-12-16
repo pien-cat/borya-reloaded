@@ -3,11 +3,9 @@
   "id": "mcfriend",
   "version": "1.0.2",
   "name": "Borya Reloaded",
-  "description": "Неофициальный фанатский форк мода «Боря» от DoNila (t.me/mcfriend_borya). Канал форка: t.me/boryareloaded. Друг, который живёт рядом, учится у тебя и растёт вместе с тобой. Бета.",
+  "description": "Неофициальный фанатский форк мода «Боря» от DoNila (t.me/mcfriend_borya). Форк: silentaloud. Канал форка: t.me/boryareloaded. Друг, который живёт рядом, учится у тебя и растёт вместе с тобой. Бета.",
   "authors": [
-    "DoNila"
-  ],
-  "contributors": [
+    "DoNila",
     "silentaloud"
   ],
   "contact": {
