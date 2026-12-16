@@ -33,23 +33,25 @@ Jar кладётся в папку `mods`. Другие моды не обяза
 
 ## Совместимые моды
 
-Все необязательны: Боря работает и без них. Ставьте версии **под 26.3**.
+Все необязательны: Боря работает и без них. Ставьте версии **под 26.3**. Fabric API нужен всем (он и так стоит ради Бори); остальные зависимости — в последнем столбце, ссылки ведут сразу на версии под 26.3.
 
-| Мод | Что Боря с ним умеет |
-|---|---|
-| [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated) | сажает и собирает культуры, готовит в кастрюле и на доске, складывает блюда |
-| [Rustic Delight](https://modrinth.com/mod/rustic-delight) | культуры (перцы, хлопок, кофе) и блюда |
-| [More Delight](https://modrinth.com/mod/more-delight) | блюда — в еду на складе |
-| [Crate Delight](https://modrinth.com/mod/crate-delight) | ящики и мешки с едой — на склад |
-| [Storage Delight](https://modrinth.com/mod/storage-delight) | шкафы, ящики и комоды считает сундуками склада |
-| [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia) (+ [EpheroLib](https://www.curseforge.com/minecraft/mc-mods/epherolib)) | культуры, фруктовые деревья, дикие грядки, готовка |
-| [Let's Do Vinery](https://modrinth.com/mod/lets-do-vinery), [Bakery](https://modrinth.com/mod/lets-do-bakery-farmcharm-compat), [Farm & Charm](https://modrinth.com/mod/lets-do-farm-charm) (+ [Foundation](https://modrinth.com/mod/lets-do-foundation)) | вино, выпечка, станции готовки. Официально только 1.21.1 — под 26.3 через [патчер](#lets-do-под-263) |
-| [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | рубит деревья и сажает саженцы мода |
-| [Alex's Caves Continued](https://modrinth.com/mod/alexs-caves-continued) | копает руды мода (урановую не трогает), знает его зверей и мобов |
-| [Alex's Mobs Continued](https://modrinth.com/mod/alexs-mobs-continued) | отличает хищников от мирных, реагирует на зверей |
-| [Naturalist](https://modrinth.com/mod/naturalist) | то же для зверей Naturalist |
-| [Waystones](https://modrinth.com/mod/waystones), [Ender Nexus](https://modrinth.com/mod/ender-nexus) | после твоего телепорта Боря догоняет тебя |
-| [FallingTree](https://modrinth.com/mod/fallingtree), [VeinMiner](https://modrinth.com/mod/veinminer) | не мешают: Боря рубит и копает как обычно |
+| Мод | Что Боря с ним умеет | Нужно поставить ещё |
+|---|---|---|
+| [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated/versions?g=26.3) | сажает и собирает культуры, готовит в кастрюле и на доске, складывает блюда | — |
+| [Rustic Delight](https://modrinth.com/mod/rustic-delight/versions?g=26.3) | культуры (перцы, хлопок, кофе) и блюда | [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated/versions?g=26.3), [Cloth Config](https://modrinth.com/mod/cloth-config/versions?g=26.3) |
+| [More Delight](https://modrinth.com/mod/more-delight/versions?g=26.3) | блюда — в еду на складе | [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated/versions?g=26.3), [Delight Lib](https://modrinth.com/mod/delight-lib/versions?g=26.3) |
+| [Crate Delight](https://modrinth.com/mod/crate-delight/versions?g=26.3) | ящики и мешки с едой — на склад | — |
+| [Storage Delight](https://modrinth.com/mod/storage-delight/versions?g=26.3) | шкафы, ящики и комоды считает сундуками склада | — |
+| [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia) | культуры, фруктовые деревья, дикие грядки, готовка | [EpheroLib](https://www.curseforge.com/minecraft/mc-mods/epherolib) |
+| [Let's Do Vinery](https://modrinth.com/mod/lets-do-vinery), [Bakery](https://modrinth.com/mod/lets-do-bakery-farmcharm-compat), [Farm & Charm](https://modrinth.com/mod/lets-do-farm-charm) | вино, выпечка, станции готовки. Официально только 1.21.1 — под 26.3 через [патчер](#lets-do-под-263) | [Foundation](https://modrinth.com/mod/lets-do-foundation) (патчер собирает сам), [Architectury API](https://modrinth.com/mod/architectury-api/versions?g=26.3), [Cloth Config](https://modrinth.com/mod/cloth-config/versions?g=26.3) |
+| [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty/versions?g=26.3) | рубит деревья и сажает саженцы мода | [TerraBlender](https://modrinth.com/mod/terrablender/versions?g=26.3), [GlitchCore](https://modrinth.com/mod/glitchcore/versions?g=26.3) |
+| [Alex's Caves Continued](https://modrinth.com/mod/alexs-caves-continued/versions?g=26.3) | копает руды мода (урановую не трогает), знает его зверей и мобов | [CodxLib](https://modrinth.com/mod/codxlib/versions?g=26.3) |
+| [Alex's Mobs Continued](https://modrinth.com/mod/alexs-mobs-continued/versions?g=26.3) | отличает хищников от мирных, реагирует на зверей | [CodxLib](https://modrinth.com/mod/codxlib/versions?g=26.3) |
+| [Naturalist](https://modrinth.com/mod/naturalist/versions?g=26.3) | то же для зверей Naturalist | — |
+| [Waystones](https://modrinth.com/mod/waystones/versions?g=26.3) | после твоего телепорта Боря догоняет тебя | [Balm](https://modrinth.com/mod/balm/versions?g=26.3), [Shogi](https://modrinth.com/mod/shogi/versions?g=26.3) |
+| [Ender Nexus](https://modrinth.com/mod/ender-nexus/versions?g=26.3) | то же после телепорта | — |
+| [FallingTree](https://modrinth.com/mod/fallingtree/versions?g=26.3) | не мешает: Боря рубит как обычно | — |
+| [VeinMiner](https://modrinth.com/mod/veinminer/versions?g=26.3) | не мешает: Боря копает как обычно | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin/versions?g=26.3) |
 
 Совместимость сделана через общие теги, без жёстких зависимостей. Глубже с Alex's Caves (биомы, опасные блоки) — в планах.
 
