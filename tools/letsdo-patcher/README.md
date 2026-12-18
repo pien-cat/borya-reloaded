@@ -6,6 +6,6 @@
 - Перед работой сверяет SHA-1 официальных jar, после — SHA-256 содержимого результата с эталоном.
 - `build.sh` собирает патчер, но ему нужны наши jar 26.3 (`../jars`) и официальные (`../upstream-jars`) — их в репо нет.
 
-Код патчера — GPL-3.0-only (`LICENSE`). Сами моды Let's Do принадлежат Satisfy.
+Код патчера — все права защищены (`LICENSE`). Сами моды Let's Do принадлежат Satisfy.
 
-Copyright (c) 2026 silentaloud · [GPL-3.0-only](LICENSE)
+Copyright (c) 2026 silentaloud · все права защищены ([LICENSE](LICENSE))

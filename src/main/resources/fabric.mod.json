@@ -12,7 +12,7 @@
     "sources": "https://github.com/pien-cat/borya-reloaded",
     "issues": "https://github.com/pien-cat/borya-reloaded/issues"
   },
-  "license": "GPL-3.0-only",
+  "license": "LicenseRef-All-Rights-Reserved",
   "icon": "assets/mcfriend/icon.png",
   "environment": "*",
   "entrypoints": {
