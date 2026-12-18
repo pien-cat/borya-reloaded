@@ -3,18 +3,16 @@
   "id": "mcfriend",
   "version": "1.0.2",
   "name": "Borya Reloaded",
-  "description": "Неофициальный фанатский форк мода «Боря» от DoNila (t.me/mcfriend_borya). Форк: silentaloud. Канал форка: t.me/boryareloaded. Друг, который живёт рядом, учится у тебя и растёт вместе с тобой. Бета.",
+  "description": "Боря — компаньон, который живёт рядом с игроком, работает, ест, спит и разговаривает.",
   "authors": [
-    "DoNila",
     "silentaloud"
   ],
   "contact": {
-    "homepage": "https://t.me/boryareloaded", "sources": "https://github.com/pien-cat/borya-reloaded", "issues": "https://github.com/pien-cat/borya-reloaded/issues"
+    "homepage": "https://t.me/boryareloaded",
+    "sources": "https://github.com/pien-cat/borya-reloaded",
+    "issues": "https://github.com/pien-cat/borya-reloaded/issues"
   },
-  "license": [
-    "LicenseRef-DoNila-Permission",
-    "PolyForm-Noncommercial-1.0.0"
-  ],
+  "license": "GPL-3.0-only",
   "icon": "assets/mcfriend/icon.png",
   "environment": "*",
   "entrypoints": {

@@ -20,7 +20,7 @@ import net.minecraft.network.chat.Component;
 public class ПомощьЭкран extends Screen {
     public static final String КАНАЛ = "https://t.me/boryareloaded";
     public static final String ИСХОДНИКИ = "https://github.com/pien-cat/borya-reloaded";
-    public static final String ОРИГИНАЛ = "https://t.me/mcfriend_borya";
+    public static final String ЛИЦЕНЗИЯ = "https://www.gnu.org/licenses/gpl-3.0.html";
 
     /** клавиша (id из KeyMapping) — что делает */
     private static final String[][] КЛАВИШИ = {
@@ -58,7 +58,7 @@ public class ПомощьЭкран extends Screen {
         int ц = this.width / 2, y = this.верх() + 152;
         this.ссылка("Канал в Telegram", КАНАЛ, ц - 154, y);
         this.ссылка("Исходники", ИСХОДНИКИ, ц - 50, y);
-        this.ссылка("Оригинал DoNila", ОРИГИНАЛ, ц + 54, y);
+        this.ссылка("GPL v3", ЛИЦЕНЗИЯ, ц + 54, y);
         this.addRenderableWidget(Button.builder(Component.literal("Понятно"), b -> this.onClose())
                 .bounds(ц - 50, y + 24, 100, 20).build());
     }
@@ -85,6 +85,6 @@ public class ПомощьЭкран extends Screen {
         холст.centeredText(this.font, Component.literal(Отчёт.можно()
                 ? "§7Баг? Нажми B, опиши и жми «Отправить». Новости — в канале."
                 : "§7Новости, обновления и баги — в канале. Баг присылай с logs/latest.log."), ц, ny, белый);
-        холст.centeredText(this.font, Component.literal("§7Borya Reloaded — бесплатный фанатский форк, с разрешения DoNila."), ц, ny + 12, белый);
+        холст.centeredText(this.font, Component.literal("§7Borya Reloaded — GPL v3."), ц, ny + 12, белый);
     }
 }

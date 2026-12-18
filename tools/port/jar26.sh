@@ -24,7 +24,7 @@ z=$(grep 'error:' "$S/javac.log" | grep -vE 'in (MenuScreens|MenuType)$' || true
 if [ -n "$z" ]; then echo "$z"; echo "jar не собран: закрытое в игре (см. $S/javac.log)"; exit 1; fi
 rm -rf "$OUT/jar" && mkdir -p "$OUT/jar"
 cp -r "$OUT/cls/." "$OUT/jar/"
-cp -r "$HERE/src/main/resources/." "$OUT/jar/"
+cp -r "$HERE/src/main/resources/." "$HERE/LICENSE.md" "$HERE/LICENSES" "$OUT/jar/"
 ver=$(python3 -c "import json;print(json.load(open('$HERE/src/main/resources/fabric.mod.json'))['version'])")
 JAR="$OUT/mcfriend-$ver-26.3.jar"
 rm -f "$JAR"

@@ -1,7 +1,7 @@
 // Патчер Let's Do → Minecraft 26.3 (Fabric).
 // Сам не содержит модов: скачивает официальные jar 1.21.1 с Modrinth (или берёт
 // их из папки), сверяет SHA-1 и накладывает бинарную разницу до версии 26.3.
-// Код патчера — MIT.
+// SPDX-License-Identifier: GPL-3.0-only
 
 import java.io.*;
 import java.net.URI;
